@@ -4,7 +4,7 @@
     "issues_user": "github-actions[bot]",
     "comments_url": "https://api.github.com/repos/wdssmq/GesF-Note/issues/11/comments",
     "created_at": "2026-10-24T05:52:51Z",
-    "updated_at": "2026-11-21T04:25:07Z",
+    "updated_at": "2026-11-25T05:46:25Z",
     "note_data": [
         {
             "Title": "wdssmq/zbp_odd_Later",
@@ -77,7 +77,15 @@
             "Tags": "哔哩哔哩",
             "Type": "视频",
             "Url": "https://www.bilibili.com/video/BV1TG4y1s7d9"
+        },
+        {
+            "Title": "wdssmq/userscript",
+            "Desc": "各种「GM_脚本」",
+            "Source": "[url=https://github.com/wdssmq]wdssmq (沉冰浮水)@github[/url]",
+            "Tags": "GitHub",
+            "Type": "代码",
+            "Url": "https://github.com/wdssmq/userscript"
         }
     ],
-    "note_count": 9
+    "note_count": 10
 }
